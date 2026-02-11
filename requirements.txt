@@ -1,0 +1,7 @@
+# Optional dependencies for improved accuracy
+
+# Recommended: DEX analysis and APK parsing
+androguard>=3.4.0
+
+# Optional: Additional APK utilities
+# apkutils2>=1.0.0
